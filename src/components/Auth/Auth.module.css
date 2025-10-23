@@ -1,0 +1,113 @@
+.authContainer {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 2rem;
+}
+
+.authCard {
+  background: white;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.authCard h2 {
+  text-align: center;
+  margin-bottom: 0.5rem;
+  color: #2b2d42;
+}
+
+.subtitle {
+  text-align: center;
+  color: #8d99ae;
+  margin-bottom: 2rem;
+}
+
+.authForm {
+  width: 100%;
+}
+
+.inputGroup {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.inputGroup input {
+  width: 100%;
+  padding: 0.75rem 2.5rem 0.75rem 0.75rem;
+  border: 2px solid #e9ecef;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.inputGroup input:focus {
+  outline: none;
+  border-color: #4361ee;
+}
+
+.inputIcon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #8d99ae;
+}
+
+.passwordToggle {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #8d99ae;
+  cursor: pointer;
+}
+
+.passwordToggle:hover {
+  color: #2b2d42;
+}
+
+.authButton {
+  width: 100%;
+  padding: 0.75rem;
+  background: #4361ee;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.authButton:hover:not(:disabled) {
+  background: #3a0ca3;
+}
+
+.authButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.authSwitch {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: #8d99ae;
+}
+
+.authSwitch a {
+  color: #4361ee;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.authSwitch a:hover {
+  text-decoration: underline;
+}

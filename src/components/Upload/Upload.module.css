@@ -1,0 +1,151 @@
+.uploadContainer {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.uploadContainer h3 {
+  color: #2b2d42;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #2b2d42;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #e9ecef;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+  outline: none;
+  border-color: #4361ee;
+}
+
+.formGroup textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.dropzone {
+  border: 2px dashed #e9ecef;
+  border-radius: 12px;
+  padding: 3rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 1.5rem;
+}
+
+.dropzone:hover,
+.dropzone.active {
+  border-color: #4361ee;
+  background-color: #f8f9ff;
+}
+
+.uploadIcon {
+  font-size: 3rem;
+  color: #8d99ae;
+  margin-bottom: 1rem;
+}
+
+.dropzone p {
+  margin-bottom: 0.5rem;
+  color: #2b2d42;
+}
+
+.dropzone small {
+  color: #8d99ae;
+}
+
+.filePreview {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border: 2px solid #e9ecef;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  background: #f8f9fa;
+}
+
+.fileIcon {
+  font-size: 2rem;
+  color: #4361ee;
+  margin-right: 1rem;
+}
+
+.fileInfo {
+  flex: 1;
+}
+
+.fileName {
+  display: block;
+  font-weight: 600;
+  color: #2b2d42;
+  margin-bottom: 0.25rem;
+}
+
+.fileSize {
+  color: #8d99ae;
+  font-size: 0.9rem;
+}
+
+.removeButton {
+  background: none;
+  border: none;
+  color: #e63946;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.removeButton:hover {
+  background: #ffeaea;
+}
+
+.uploadButton {
+  width: 100%;
+  padding: 1rem;
+  background: #4361ee;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.uploadButton:hover:not(:disabled) {
+  background: #3a0ca3;
+}
+
+.uploadButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
